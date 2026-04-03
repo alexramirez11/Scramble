@@ -1,0 +1,61 @@
+.button {
+    -fx-background-color: orange;
+    background-color: orange;
+}
+
+.button:hover {
+    -fx-background-color: red;
+    background-color: red;
+    -fx-text-fill: white;
+}
+
+.table-cell.colored-col {
+    -fx-text-fill: green;
+    -fx-font-size: 24px;
+    font-size: 24px;
+}
+
+.table-row-cell:even {
+    -fx-background-color: black;
+    background-color: black;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: rgb(41, 38, 38);
+    background-color: rgb(41, 38, 38);
+}
+
+#missedBox {
+    -fx-background-color: crimson;
+    background-color: crimson;
+}
+
+#missedLabel {
+    -fx-background-color: crimson;
+    background-color: crimson;
+    -fx-text-fill: white;
+    -fx-font-size: 70px;
+    font-size: 70px;
+}
+
+#missedTitle {
+    -fx-background-color: crimson;
+    background-color: crimson;
+    -fx-text-fill: white;
+    -fx-font-size: 90px;
+    font-size: 90px;
+}
+
+#back:hover {
+    -fx-background-color: black;
+    background-color: black;
+    -fx-text-fill: white;
+}
+
+#start {
+    -fx-text-fill: black;
+}
+
+#end {
+    -fx-text-fill: white;
+}
