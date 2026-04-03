@@ -26,6 +26,16 @@ cd Scramble
 
 #### Run the App:
 ```
-javac -- module-path lib --add-modules javafx.controls *.java
+javac --module-path lib --add-modules javafx.controls *.java
 java --module-path lib --add-modules javafx.controls Scramble
 ```
+
+## Demo:
+#### Start Menu:
+![Start Menu](assets/Start-menu.png)
+
+#### Difficulty Selection:
+![Settings Page](assets/settings-screenshot.png)
+
+#### Gameplay:
+![Gameplay](assets/gameplay-screenshot.png)

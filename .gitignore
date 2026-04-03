@@ -4,3 +4,5 @@ lib/
 EightLetterTest.java
 DebugWordList.txt
 Scores.txt
+*.class
+run
